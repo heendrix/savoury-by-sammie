@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { font-family: Montserrat, system-ui, sans-serif; color: #2E1A26; background: #fff; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, .font-serif { font-family: "Cormorant Garamond", Georgia, serif; }
+:focus-visible { outline: 3px solid #C43B83; outline-offset: 2px; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-colors min-h-[44px]; }
+  .btn-primary { @apply bg-magenta text-white hover:bg-plum; }
+  .btn-ghost { @apply border border-magenta text-magenta hover:bg-blush; }
+  .btn-light { @apply bg-white text-magenta hover:bg-blush; }
+  .input { @apply w-full rounded-xl border border-line bg-white px-4 py-3 text-base text-ink placeholder:text-muted/60 focus:border-pink focus:outline-none; }
+  .label { @apply mb-1.5 block text-sm font-medium text-ink; }
+}
